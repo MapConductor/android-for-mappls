@@ -1,6 +1,5 @@
 package com.mapconductor.mappls
 
-import android.view.View
 import com.mapconductor.core.features.GeoRectBounds
 import com.mapconductor.core.map.CameraPaddingEmulation
 import com.mapconductor.core.map.CameraRestriction
@@ -11,6 +10,7 @@ import com.mapconductor.core.map.buildVisibleRegion
 import com.mapconductor.mappls.zoom.ZoomAltitudeConverter
 import com.mappls.sdk.maps.camera.CameraUpdateFactory
 import com.mappls.sdk.maps.constants.MapplsConstants
+import android.view.View
 import kotlinx.coroutines.launch
 
 /**

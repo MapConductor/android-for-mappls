@@ -91,7 +91,9 @@ fun MapplsMapView(
         viewProvider = {
             val cameraPosition =
                 // パディングはネイティブに渡さない。接続時の moveCamera が中心のずらしで適用する。
-                state.cameraPosition.copy(paddings = MapPaddings.Zeros).toCameraPosition(context.resources.displayMetrics.density)
+                state.cameraPosition
+                    .copy(paddings = MapPaddings.Zeros)
+                    .toCameraPosition(context.resources.displayMetrics.density)
             val mapInitOptions =
                 MapplsMapOptions
                     .createFromAttributes(context)
