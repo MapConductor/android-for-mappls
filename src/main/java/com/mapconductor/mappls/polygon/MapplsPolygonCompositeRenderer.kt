@@ -22,7 +22,9 @@ class MapplsPolygonCompositeRenderer(
     val fill: MapplsPolygonOverlayRenderer,
     val outline: MapplsPolylineOverlayRenderer,
 ) : PolygonOverlayRendererInterface<MapplsActualPolygon> {
-    override suspend fun onAdd(data: List<PolygonOverlayRendererInterface.AddParamsInterface>): List<MapplsActualPolygon?> {
+    override suspend fun onAdd(
+        data: List<PolygonOverlayRendererInterface.AddParamsInterface>,
+    ): List<MapplsActualPolygon?> {
         val polygons = fill.onAdd(data)
         data.forEachIndexed { index, params ->
             if (polygons[index] != null) putOutline(params.state)

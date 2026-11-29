@@ -2,8 +2,8 @@ package com.mapconductor.mappls
 
 import com.mapconductor.core.circle.CIRCLE_TILE_LAYER_ID
 import com.mapconductor.core.circle.CircleTiler
-import com.mapconductor.core.circle.circleTileRasterLayerState
 import com.mapconductor.core.circle.OnCircleEventHandler
+import com.mapconductor.core.circle.circleTileRasterLayerState
 import com.mapconductor.core.controller.BaseMapViewController
 import com.mapconductor.core.features.GeoPointInterface
 import com.mapconductor.core.features.GeoRectBounds
