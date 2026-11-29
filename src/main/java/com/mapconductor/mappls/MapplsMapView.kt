@@ -169,7 +169,6 @@ fun MapplsMapView(
                 mapController.setMapClickListener(onMapClick)
                 mapController.setMapDesignTypeChangeListener(state::onMapDesignTypeChange)
                 mapController.setMapLongClickListener(onMapLongClick)
-                cameraRestriction?.let { mapController.setCameraRestriction(it) }
                 state.setController(mapController)
                 // Post an initial camera update after layout to compute visibleRegion correctly
                 holder.mapView.post { mapController.sendInitialCameraUpdate() }
@@ -197,6 +196,7 @@ fun MapplsMapView(
         // still uses. Destroying it ends the render thread, whose camera
         // listeners otherwise keep the controller and every overlay alive.
         onDestroyMapView = { mapView -> mapView.onDestroy() },
+        cameraRestriction = cameraRestriction,
         content = content, // This might need adjustment based on how overlays are handled
     )
 }
