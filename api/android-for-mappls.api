@@ -119,7 +119,7 @@ public final class com.mapconductor.mappls.MapplsMapViewSaver extends com.mapcon
   public com.mapconductor.core.map.MapViewStateInterface createState(java.lang.String, android.os.Bundle, com.mapconductor.core.map.MapCameraPosition);
   public java.lang.String getStateId(com.mapconductor.core.map.MapViewStateInterface);
 }
-public final class com.mapconductor.mappls.MapplsMapViewScope extends com.mapconductor.compose.MapViewScope {
+public final class com.mapconductor.mappls.MapplsMapViewScope extends com.mapconductor.core.map.MapViewScope {
   public com.mapconductor.mappls.MapplsMapViewScope();
 }
 public final class com.mapconductor.mappls.MapplsOverlayStacking {
