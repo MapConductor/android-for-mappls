@@ -211,6 +211,7 @@ public interface com.mapconductor.mappls.MapplsViewControllerInterface extends c
 public final class com.mapconductor.mappls.MapplsViewControllerInterface$DefaultImpls {
   public static void setCameraRestriction(com.mapconductor.mappls.MapplsViewControllerInterface, com.mapconductor.core.map.CameraRestriction);
   public static void applyUISettings(com.mapconductor.mappls.MapplsViewControllerInterface, com.mapconductor.core.map.MapUISettings);
+  public static kotlin.jvm.functions.Function0<kotlin.Unit> addMapClickObserver(com.mapconductor.mappls.MapplsViewControllerInterface, kotlin.jvm.functions.Function1<? super com.mapconductor.core.features.GeoPoint, kotlin.Unit>);
   public static void setMarkerAnimationOverlayHost(com.mapconductor.mappls.MapplsViewControllerInterface, com.mapconductor.core.marker.MarkerAnimationOverlayHost);
 }
 public final class com.mapconductor.mappls.MapplsViewControllerKt {
